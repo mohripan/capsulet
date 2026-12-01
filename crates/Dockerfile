@@ -32,7 +32,7 @@ RUN --mount=type=cache,id=capsulet-cargo-registry-v3,target=/usr/local/cargo/reg
         target/release/capsulet-scheduler target/release/capsulet-graph-worker \
         target/release/capsulet-evaluator /out/
 
-FROM debian:bookworm-slim@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc AS runtime
+FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e AS runtime
 
 # `upgrade` before `install`, so a rebuild picks up fixes Debian published
 # after this tag was cut. Without it only the named packages are current while
